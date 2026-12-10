@@ -224,6 +224,8 @@ if {[mpi_variant_isset]} {
     configure.args-append \
         -DVTK_Group_MPI:BOOL=ON \
         -DVTK_USE_MPI:BOOL=ON \
+} else {
+    configure.args-append \
         -DHDF5_IS_PARALLEL=FALSE
 }
 
