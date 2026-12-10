@@ -223,7 +223,8 @@ foreach pyver ${python_versions} {
 if {[mpi_variant_isset]} {
     configure.args-append \
         -DVTK_Group_MPI:BOOL=ON \
-        -DVTK_USE_MPI:BOOL=ON
+        -DVTK_USE_MPI:BOOL=ON \
+        -DHDF5_IS_PARALLEL=FALSE
 }
 
 # Avoid release candidates.
