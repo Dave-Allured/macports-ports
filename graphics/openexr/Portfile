@@ -7,7 +7,7 @@ PortGroup                       legacysupport   1.1
 
 github.setup                    AcademySoftwareFoundation openexr 3.5.5 v
 github.tarball_from             releases
-revision                        0
+revision                        1
 
 checksums                       rmd160  6cb3464d5c915168261cab3f6a2bbf30174cb57d \
                                 sha256  66699e84a31fb787461f0fdbeff7507479ae4096119d3a12670f9baedb8288eb \
