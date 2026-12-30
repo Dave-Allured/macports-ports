@@ -1,12 +1,12 @@
---- process2d/SConscript	2026-04-30 12:03:24.000000000 -0400
-+++ process2d/SConscript	2026-04-30 12:09:20.000000000 -0400
+--- process2d/SConscript.orig	2026-11-16 17:33:40
++++ process2d/SConscript	2026-12-30 14:38:18
 @@ -3,7 +3,7 @@
  tools = ['default', 'prefixoptions', 'vardb', 'raf', 'netcdfcxx4']
  env = Environment(tools=tools)
-
--env.Append(CXXFLAGS='-g -std=c++11 -Wall')
-+env.Append(CXXFLAGS=['-g', '-std=c++11', '-Wall'])
-
+ 
+-env.Append(CXXFLAGS='-g -std=c++20 -Werror -Wall -Wsign-compare')
++env.Append(CXXFLAGS=['-g', '-std=c++20', '-Werror', '-Wall', '-Wsign-compare'])
+ 
  sources = Split("""
  process2d.cpp
 --- vardb/site_scons/eol_scons/eol_scons/tools/boost_regex.py	2026-04-30 12:03:24.000000000 -0400
