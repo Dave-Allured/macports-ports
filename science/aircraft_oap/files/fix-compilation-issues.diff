@@ -5,7 +5,7 @@
  env = Environment(tools=tools)
  
 -env.Append(CXXFLAGS='-g -std=c++20 -Werror -Wall -Wsign-compare')
-+env.Append(CXXFLAGS=['-g', '-std=c++20', '-Werror', '-Wall', '-Wsign-compare'])
++env.Append(CXXFLAGS=['-g', '-std=c++20', '-Wall', '-Wsign-compare'])
  
  sources = Split("""
  process2d.cpp
